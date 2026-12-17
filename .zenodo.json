@@ -1,0 +1,41 @@
+{
+  "title": "Arrow Puzzle Verified Boards Complexity Dataset (v1.0.0)",
+  "upload_type": "dataset",
+  "description": "<p>A clean, UTF-8, <strong>CC BY 4.0</strong> benchmark dataset of structural and topological complexity metrics for <strong>140 verified 2D grid arrow-removal puzzle boards</strong> from <a href=\"https://arrowpuzzle.app/\">Arrow Puzzle</a>, a daily browser logic puzzle destination.</p><p>Every board in <code>arrow-puzzle-boards-v1.csv</code> is independently verified as deadlock-free using Kahn's topological sort via the open-source MIT package <a href=\"https://github.com/hongcsd/arrow-puzzle-solver\">arrow-puzzle-solver</a>. The dataset covers two verified board families:</p><ul><li><strong>journey-100 (100 boards)</strong>: Progressive campaign boards spanning 18×18 grids to dense silhouettes across rectangle, rounded, diamond, blob, and pattern masks.</li><li><strong>dense-patterns-v2 (40 boards)</strong>: 20 original 60×60 silhouette pattern boards (leaf, heart, cat, rocket, elephant, etc.), each with separate Journey and Daily Challenge layouts (91–165 arrows per board; max dependency depth up to 117).</li></ul><p><strong>Related Resources</strong></p><ul><li>Play the live game (100 levels + daily one-life puzzle, free in browser): <a href=\"https://arrowpuzzle.app/\">Arrow Puzzle</a></li><li>Today's shared one-life puzzle: <a href=\"https://arrowpuzzle.app/daily\">Arrow Puzzle Daily Challenge</a></li><li>Board generation &amp; dual-order verification methodology: <a href=\"https://arrowpuzzle.app/how-levels-are-made\">How Arrow Puzzle Levels Are Made</a></li><li>Japanese edition: <a href=\"https://arrowpuzzle.app/ja\">Arrow Puzzle (日本語)</a></li><li>Open-source solver (MIT): <a href=\"https://github.com/hongcsd/arrow-puzzle-solver\">github.com/hongcsd/arrow-puzzle-solver</a></li></ul>",
+  "creators": [
+    {
+      "name": "Zhang, Hong",
+      "affiliation": "Arrow Puzzle"
+    }
+  ],
+  "keywords": [
+    "arrow puzzle",
+    "combinatorial games",
+    "directed acyclic graph",
+    "topological sort",
+    "procedural level generation",
+    "grid puzzle benchmark",
+    "deadlock detection"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hongcsd/arrow-puzzle-boards-dataset",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/hongcsd/arrow-puzzle-solver",
+      "relation": "isCompiledBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arrowpuzzle.app/how-levels-are-made",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
